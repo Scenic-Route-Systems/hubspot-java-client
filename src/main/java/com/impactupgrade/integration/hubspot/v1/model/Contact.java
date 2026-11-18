@@ -15,12 +15,6 @@ public class Contact implements AbstractModel {
   @JsonProperty("list-memberships")
   private List<ContactListMembership> listMemberships;
 
-  // TODO: Remove? Specific to an Impact Upgrade client or two...
-  @JsonProperty("salesforcecontactid")
-  private String salesforceContactId;
-  @JsonProperty("salesforceaccountid")
-  private String salesforceAccountId;
-
   public long getVid() {
     return vid;
   }
@@ -61,22 +55,6 @@ public class Contact implements AbstractModel {
     this.listMemberships = listMemberships;
   }
 
-  public String getSalesforceContactId() {
-    return salesforceContactId;
-  }
-
-  public void setSalesforceContactId(String salesforceContactId) {
-    this.salesforceContactId = salesforceContactId;
-  }
-
-  public String getSalesforceAccountId() {
-    return salesforceAccountId;
-  }
-
-  public void setSalesforceAccountId(String salesforceAccountId) {
-    this.salesforceAccountId = salesforceAccountId;
-  }
-
   @Override
   public String toString() {
     return "Contact{" +
@@ -85,8 +63,6 @@ public class Contact implements AbstractModel {
         ", portalId=" + portalId +
         ", properties=" + properties +
         ", listMemberships=" + listMemberships +
-        ", salesforceContactId='" + salesforceContactId + '\'' +
-        ", salesforceAccountId='" + salesforceAccountId + '\'' +
         '}';
   }
 }
