@@ -2,9 +2,9 @@
 
 A work-in-progress Java wrapper around the HubSpot API, including a mix of V1 and V3 endpoints.
 
-## Impact Upgrade
+## Scenic Route Systems
 
-[Impact Upgrade](https://www.impactupgrade.com) is a tech and operations consulting company that solely partners with nonprofits and for-good businesses. We make the complex simple, focusing on back-office operations and making big ideas a reality. Don't fight a multiple-front battle! You know your mission. We know tech.
+[Scenic Route Systems](https://scenicroute.systems/) is a software engineering and data company that partners with nonprofits and people-serving businesses. We provide tech-for-humans, making the complex simple so organizations can focus on impact. FOCUS AREAS: integration, automation, databases & CRMs, data-intensive software development, at-scale systems, long-term partnerships, and consulting. We'd love to serve you!
 
 ## Usage
 

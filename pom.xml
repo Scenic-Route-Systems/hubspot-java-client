@@ -10,22 +10,22 @@
 
   <name>hubspot-java-client</name>
   <description>TODO</description>
-  <url>https://github.com/impactupgrade/hubspot-java-client</url>
+  <url>https://github.com/Scenic-Route-Systems/hubspot-java-client</url>
   <scm>
-    <url>https://github.com/impactupgrade/hubspot-java-client</url>
+    <url>https://github.com/Scenic-Route-Systems/hubspot-java-client</url>
   </scm>
   <licenses>
     <license>
       <name>Apache License 2.0</name>
-      <url>https://github.com/impactupgrade/hubspot-java-client/blob/master/LICENSE</url>
+      <url>https://github.com/Scenic-Route-Systems/hubspot-java-client/blob/master/LICENSE</url>
     </license>
   </licenses>
   <developers>
     <developer>
       <name>Brett Meyer</name>
-      <email>brett@impactupgrade.com</email>
-      <organization>Impact Upgrade</organization>
-      <organizationUrl>https://www.impactupgrade.com</organizationUrl>
+      <email>brett@scenicroute.systems</email>
+      <organization>Scenic Route Systems</organization>
+      <organizationUrl>https://scenicroute.systems/</organizationUrl>
     </developer>
   </developers>
 
@@ -82,22 +82,6 @@
       <artifactId>jersey-hk2</artifactId>
       <version>${version.jersey}</version>
     </dependency>
-    <dependency>
-      <groupId>com.sun.xml.ws</groupId>
-      <artifactId>jaxws-rt</artifactId>
-      <version>3.0.0</version>
-      <type>pom</type>
-    </dependency>
-    <dependency>
-      <groupId>com.sun.xml.ws</groupId>
-      <artifactId>rt</artifactId>
-      <version>3.0.0</version>
-    </dependency>
-<!--    <dependency>-->
-<!--      <groupId>javax.xml.bind</groupId>-->
-<!--      <artifactId>jaxb-api</artifactId>-->
-<!--      <version>2.3.1</version>-->
-<!--    </dependency>-->
 
     <!-- logging -->
     <dependency>
@@ -223,20 +207,10 @@
   </profiles>
 
   <repositories>
-    <!-- allow sonatype snapshots, primarily for open source SDKs from Impact Upgrade -->
+    <!-- allow sonatype snapshots, primarily for open source SDKs from Scenic Route Systems -->
     <repository>
       <id>central-portal-snapshots</id>
       <url>https://central.sonatype.com/repository/maven-snapshots/</url>
-      <releases>
-        <enabled>false</enabled>
-      </releases>
-      <snapshots>
-        <enabled>true</enabled>
-      </snapshots>
-    </repository>
-    <repository>
-      <id>oss.sonatype.org-snapshot</id>
-      <url>https://oss.sonatype.org/content/repositories/snapshots</url>
       <releases>
         <enabled>false</enabled>
       </releases>
