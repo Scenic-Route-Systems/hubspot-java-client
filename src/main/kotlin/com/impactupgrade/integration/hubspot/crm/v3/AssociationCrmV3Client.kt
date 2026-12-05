@@ -3,8 +3,8 @@ package com.impactupgrade.integration.hubspot.crm.v3
 import com.impactupgrade.integration.hubspot.*
 import org.apache.logging.log4j.LogManager
 import org.apache.logging.log4j.Logger
-import javax.ws.rs.client.Entity
-import javax.ws.rs.core.MediaType
+import jakarta.ws.rs.client.Entity
+import jakarta.ws.rs.core.MediaType
 
 class AssociationCrmV3Client(apiKey: String) : AbstractCrmV3Client(
   apiKey,

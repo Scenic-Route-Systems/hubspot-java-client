@@ -9,13 +9,12 @@ import com.impactupgrade.integration.hubspot.ApiError
 import com.impactupgrade.integration.hubspot.HubSpotException
 import org.apache.logging.log4j.LogManager
 import org.apache.logging.log4j.Logger
-import org.glassfish.jersey.client.HttpUrlConnectorProvider
 import org.glassfish.jersey.media.multipart.MultiPartFeature
 import java.net.http.HttpResponse
-import javax.ws.rs.client.ClientBuilder
-import javax.ws.rs.core.Response
-import javax.ws.rs.ext.ContextResolver
-import javax.ws.rs.ext.Provider
+import jakarta.ws.rs.client.ClientBuilder
+import jakarta.ws.rs.core.Response
+import jakarta.ws.rs.ext.ContextResolver
+import jakarta.ws.rs.ext.Provider
 
 
 abstract class AbstractCrmV3Client(
@@ -28,8 +27,6 @@ abstract class AbstractCrmV3Client(
   protected val target = ClientBuilder.newBuilder().build()
       .register(JacksonConfig::class.java)
       .register(MultiPartFeature::class.java)
-      // forces Jersey to allow PATCH methods
-      .property(HttpUrlConnectorProvider.SET_METHOD_WORKAROUND, true)
       .target("https://api.hubapi.com").path(path)
 
   protected fun <T: Any?> handleError(response: Response, attemptCount: Int, retryFunction: (Int) -> T): T {
@@ -80,7 +77,7 @@ abstract class AbstractCrmV3Client(
     @JvmStatic
     protected val objectMapper: ObjectMapper = ObjectMapper()
         .registerModule(ParanamerModule())
-        .registerModule(KotlinModule())
+        .registerModule(KotlinModule.Builder().build())
         .disable(DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES)
         .disable(DeserializationFeature.FAIL_ON_NULL_CREATOR_PROPERTIES)
         .setSerializationInclusion(JsonInclude.Include.NON_NULL)

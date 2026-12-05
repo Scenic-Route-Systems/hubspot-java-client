@@ -3,9 +3,9 @@ package com.impactupgrade.integration.hubspot.form.v3
 import com.impactupgrade.integration.hubspot.Form
 import org.apache.logging.log4j.LogManager
 import org.apache.logging.log4j.Logger
-import javax.ws.rs.client.ClientBuilder
-import javax.ws.rs.client.Entity
-import javax.ws.rs.core.MediaType
+import jakarta.ws.rs.client.ClientBuilder
+import jakarta.ws.rs.client.Entity
+import jakarta.ws.rs.core.MediaType
 
 class FormV3Client(private val portalId: String) {
 

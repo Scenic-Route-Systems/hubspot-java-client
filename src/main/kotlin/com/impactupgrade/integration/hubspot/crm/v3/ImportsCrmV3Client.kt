@@ -9,8 +9,8 @@ import org.apache.logging.log4j.Logger
 import org.glassfish.jersey.media.multipart.FormDataMultiPart
 import org.glassfish.jersey.media.multipart.file.FileDataBodyPart
 import java.io.File
-import javax.ws.rs.client.Entity
-import javax.ws.rs.core.MediaType
+import jakarta.ws.rs.client.Entity
+import jakarta.ws.rs.core.MediaType
 
 class ImportsCrmV3Client(apiKey: String) : AbstractCrmV3Client(
   apiKey,

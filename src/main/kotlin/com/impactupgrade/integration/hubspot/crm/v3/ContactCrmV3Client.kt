@@ -7,8 +7,8 @@ import java.net.URI
 import java.net.http.HttpClient
 import java.net.http.HttpRequest
 import java.net.http.HttpResponse
-import javax.ws.rs.client.Entity
-import javax.ws.rs.core.MediaType
+import jakarta.ws.rs.client.Entity
+import jakarta.ws.rs.core.MediaType
 import kotlin.reflect.full.declaredMemberProperties
 
 class ContactCrmV3Client(apiKey: String) : AbstractCrmV3Client(
